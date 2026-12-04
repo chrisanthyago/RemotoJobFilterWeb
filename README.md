@@ -1,6 +1,8 @@
 # RemotoJob Filter Web
 
-Webpage for RemotoJob Filter, a Chrome extension that allows you to filter job offers on RemotoJob website [remotojob.com](https://remotojob.com/) based on your preferences. The extension provides a user-friendly interface to select the desired filters and displays the filtered job offers in a clear and organized manner.
+Webpage for RemotoJob Filter, a Chrome extension that allows you to filter job offers on RemotoJob website [remotojob.com](https://web.archive.org/web/20260829233225/https://remotojob.com/) based on your preferences. The extension provides a user-friendly interface to select the desired filters and displays the filtered job offers in a clear and organized manner.
+
+![RemotoJob Filter Web](https://remotojobfilter.pages.dev/img/product_hero_slider_pastel_tech_2.webp "RemotoJob Filter Web")
 
 ## Available at
 
